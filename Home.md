@@ -4,9 +4,11 @@ This repository will contain a full stack solution to learn about diverse techno
 
 Software Development Methodology: Wiki, Issues
 Software versioning: Git
-Backend: Python, Flask (subfolder backend)
+Backend: Python, Flask. sqlite (subfolder backend)
 Web frontend: ReactJS (subfolder web)
 Mobile frontend: pure Java-Android native (subfolder android)
 
 Every subfolder will contain its own .gitignore file configured based on the related technology.
+
+The project
 
