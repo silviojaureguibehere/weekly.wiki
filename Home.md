@@ -14,5 +14,5 @@ Mobile frontend: pure Java-Android native (subfolder android)
 
 Every subfolder will contain its own .gitignore file configured based on the related technology.
 
-The weekly [project](project)
+Weekly [requirements](requirements)
 
