@@ -1,4 +1,4 @@
-Welcome to the todolist wiki!
+Welcome to the weekly wiki!
 
 This repository will contain a full stack solution to learn about diverse technologies used in software development.
 
